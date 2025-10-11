@@ -3,10 +3,44 @@ body {
 	font-family: helvetica, arial, sans-serif;
 }
 
-h1 {
+header {
+	width: 80%;
+	height: 20%;
+	left: 10%;
+	position: absolute;
+}
+
+#page {
+	height: 80%;
+	width: 80%;
+	background: #ffffff;
+	border-radius: 1rem;
+	position: absolute;
+	left: 10%;
+	top: 20%;;
+}
+
+.principal {
+	width: 90%;
+	border-color: #0977d6;
+	border-width: 2px;
+	border-style: solid;
+	border-radius: 1rem;
+	position: relative;
+	/*top: 0.5%;*/
+	left: 5%;
+	opacity: 1;
+	z-index: 1;
+}
+
+.cuadro {
+	position: relative;
+}
+
+/*h1 {
 	color: #3a241d;
 	text-align: center;
-}
+}*/
 
 #left-container {
 	left: 0px;
@@ -102,3 +136,31 @@ h1 {
 	bottom: 45%;
 	left: 5%;
 }
+
+/*
+h1:hover {
+	color: hotpink;
+}
+
+@keyframes slide-in {
+	0% {
+		transform: translateX(-100%);
+	}
+	100% {
+		transform: translateX(0);
+	}
+}
+
+.plant {
+	animation: slide-in 1s ease-in;
+}
+
+.plant {
+	transition: width 2s, height 2s, background-color 1s;
+}
+
+.plant:hover {
+	width: 200px;
+	height: 200px;
+	background-color: goldenrod;
+}*/
